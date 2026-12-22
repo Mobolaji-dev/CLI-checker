@@ -6,3 +6,5 @@ https://httpbin.org/status/404
 
 https://httpbin.org/status/503
 
+https://does-not-exist-123.com
+
