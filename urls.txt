@@ -8,3 +8,5 @@ https://httpbin.org/status/503
 
 https://does-not-exist-123.com
 
+https://testing-api-123.com
+
